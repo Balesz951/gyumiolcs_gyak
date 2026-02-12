@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dobbal857\\source\\repos\\gyumolcs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F732114A-A9B8-4CE5-8175-B2D752EC9019}|gyumolcs\\gyumolcs.csproj|c:\\users\\dobbal857\\source\\repos\\gyumolcs\\gyumolcs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F732114A-A9B8-4CE5-8175-B2D752EC9019}|gyumolcs\\gyumolcs.csproj|solutionrelative:gyumolcs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dobbal857\\source\\repos\\gyumolcs\\gyumolcs\\Program.cs",
+              "RelativeDocumentMoniker": "gyumolcs\\Program.cs",
+              "ToolTip": "C:\\Users\\dobbal857\\source\\repos\\gyumolcs\\gyumolcs\\Program.cs",
+              "RelativeToolTip": "gyumolcs\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T09:53:02.501Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

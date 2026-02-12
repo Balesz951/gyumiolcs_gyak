@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{979DA963-80E5-4582-99CE-7B0B6B356C45}|gyumolcs\\gyumolcs.csproj|c:\\users\\dobbal857\\downloads\\gyumiolcs_gyak\\asztali_gui\\gyumolcs\\gyumolcs\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{979DA963-80E5-4582-99CE-7B0B6B356C45}|gyumolcs\\gyumolcs.csproj|solutionrelative:gyumolcs\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{979DA963-80E5-4582-99CE-7B0B6B356C45}|gyumolcs\\gyumolcs.csproj|c:\\users\\dobbal857\\downloads\\gyumiolcs_gyak\\asztali_gui\\gyumolcs\\gyumolcs\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{979DA963-80E5-4582-99CE-7B0B6B356C45}|gyumolcs\\gyumolcs.csproj|solutionrelative:gyumolcs\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{979DA963-80E5-4582-99CE-7B0B6B356C45}|gyumolcs\\gyumolcs.csproj|c:\\users\\dobbal857\\downloads\\gyumiolcs_gyak\\asztali_gui\\gyumolcs\\gyumolcs\\models\\gyumolcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{979DA963-80E5-4582-99CE-7B0B6B356C45}|gyumolcs\\gyumolcs.csproj|solutionrelative:gyumolcs\\models\\gyumolcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{979DA963-80E5-4582-99CE-7B0B6B356C45}|gyumolcs\\gyumolcs.csproj|c:\\users\\dobbal857\\downloads\\gyumiolcs_gyak\\asztali_gui\\gyumolcs\\gyumolcs\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{979DA963-80E5-4582-99CE-7B0B6B356C45}|gyumolcs\\gyumolcs.csproj|solutionrelative:gyumolcs\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\gyumolcs\\Form1.cs",
+              "RelativeDocumentMoniker": "gyumolcs\\Form1.cs",
+              "ToolTip": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\gyumolcs\\Form1.cs",
+              "RelativeToolTip": "gyumolcs\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T10:26:32.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\gyumolcs\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "gyumolcs\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\gyumolcs\\Services\\ApiService.cs",
+              "RelativeToolTip": "gyumolcs\\Services\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T10:12:35.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Gyumolcs.cs",
+              "DocumentMoniker": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\gyumolcs\\Models\\Gyumolcs.cs",
+              "RelativeDocumentMoniker": "gyumolcs\\Models\\Gyumolcs.cs",
+              "ToolTip": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\gyumolcs\\Models\\Gyumolcs.cs",
+              "RelativeToolTip": "gyumolcs\\Models\\Gyumolcs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T10:10:57.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\gyumolcs\\Form1.cs",
+              "RelativeDocumentMoniker": "gyumolcs\\Form1.cs",
+              "ToolTip": "C:\\Users\\dobbal857\\Downloads\\gyumiolcs_gyak\\asztali_GUI\\gyumolcs\\gyumolcs\\Form1.cs [Design]",
+              "RelativeToolTip": "gyumolcs\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T10:08:25.591Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
